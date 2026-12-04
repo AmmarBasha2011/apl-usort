@@ -1,0 +1,20 @@
+{
+  "name": "usort",
+  "package": "usort",
+  "version": "1.0.0",
+  "title": "مكتبة usort — مكتبة usort للغة APL للغة APL",
+  "description": "مكتبة usort للغة APL. كلمات عربية للغة APL تلف حزمة usort.",
+  "entry": "usort_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "usort"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "usort"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-usort"
+}
