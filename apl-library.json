@@ -3,7 +3,7 @@
  "package": "usort",
  "version": "1.0.0",
  "title": "مكتبة usort للغة APL",
- "description": "مكتبة usort للغة APL. كلمات عربية للغة APL تلف حزمة usort.",
+ "description": "ترتيب الاستيرادات في الشيفرة بأمان بأسماء عربية: الكتل والإعداد.",
  "entry": "usort_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
